@@ -1,0 +1,795 @@
+/* =========================
+   IRON FORGE FITNESS
+   STYLE.CSS
+========================= */
+
+:root {
+  --black: #080808;
+  --dark: #111111;
+  --dark-2: #181818;
+  --gold: #d4a853;
+  --gold-light: #f0c36a;
+  --white: #ffffff;
+  --gray: #a0a0a0;
+  --border: rgba(255,255,255,0.12);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--black);
+  color: var(--white);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  transition: 0.3s ease;
+  padding: 20px 5%;
+}
+
+.navbar.scrolled {
+  background: rgba(8, 8, 8, 0.95);
+  backdrop-filter: blur(10px);
+  padding: 12px 5%;
+  border-bottom: 1px solid var(--border);
+}
+
+.navbar__inner {
+  max-width: 1300px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navbar__logo {
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.6rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.navbar__logo span {
+  color: var(--gold);
+}
+
+.navbar__nav {
+  display: flex;
+  gap: 28px;
+}
+
+.navbar__link {
+  font-size: 0.9rem;
+  color: #ddd;
+  transition: 0.3s;
+}
+
+.navbar__link:hover {
+  color: var(--gold);
+}
+
+.navbar__toggle {
+  display: none;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.navbar__toggle span {
+  display: block;
+  width: 25px;
+  height: 2px;
+  background: white;
+  margin: 5px;
+}
+
+/* ================= BUTTON ================= */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 28px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.btn--gold {
+  background: var(--gold);
+  color: black;
+}
+
+.btn--gold:hover {
+  background: var(--gold-light);
+  transform: translateY(-3px);
+}
+
+.btn--outline {
+  border: 1px solid var(--white);
+}
+
+.btn--outline:hover {
+  background: white;
+  color: black;
+}
+
+.btn--small {
+  padding: 10px 20px;
+}
+
+/* ================= HERO ================= */
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.hero__bg {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+}
+
+.hero__bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero__scrim {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(0,0,0,0.9), rgba(0,0,0,0.4)),
+    linear-gradient(0deg, rgba(8,8,8,0.8), transparent);
+}
+
+.hero__content {
+  max-width: 1300px;
+  width: 100%;
+  margin: auto;
+  padding: 100px 5%;
+}
+
+.hero__kicker {
+  color: var(--gold);
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+  font-size: 0.8rem;
+}
+
+.hero__title {
+  font-family: 'Oswald', sans-serif;
+  text-transform: uppercase;
+  font-size: clamp(3.5rem, 9vw, 8rem);
+  line-height: 0.95;
+  max-width: 900px;
+}
+
+.hero__subtitle {
+  margin-top: 25px;
+  color: #ccc;
+  max-width: 500px;
+  font-size: 1.1rem;
+}
+
+.hero__actions {
+  display: flex;
+  gap: 15px;
+  margin-top: 35px;
+}
+
+.hero__scroll {
+  position: absolute;
+  bottom: 35px;
+  left: 5%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.hero__scroll-line {
+  width: 40px;
+  height: 1px;
+  background: var(--gold);
+}
+
+.hero__scroll-text {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+/* ================= STATS ================= */
+
+.stats {
+  background: var(--gold);
+  color: black;
+  padding: 55px 5%;
+}
+
+.stats__grid {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  text-align: center;
+  gap: 30px;
+}
+
+.stat__number {
+  display: block;
+  font-family: 'Oswald';
+  font-size: 3rem;
+  font-weight: bold;
+}
+
+.stat__label {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* ================= ABOUT ================= */
+
+.about {
+  max-width: 1300px;
+  margin: auto;
+  padding: 120px 5%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.about__media {
+  position: relative;
+}
+
+.about__media img {
+  width: 100%;
+  height: 550px;
+  object-fit: cover;
+}
+
+.about__media-frame {
+  position: absolute;
+  border: 2px solid var(--gold);
+  inset: 25px -25px -25px 25px;
+  z-index: -1;
+}
+
+.about__eyebrow,
+.section-heading__eyebrow {
+  color: var(--gold);
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 0.75rem;
+  margin-bottom: 15px;
+}
+
+.about__title,
+.section-heading__title {
+  font-family: 'Oswald';
+  text-transform: uppercase;
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
+  line-height: 1;
+  margin-bottom: 25px;
+}
+
+.about__text {
+  color: var(--gray);
+  margin-bottom: 18px;
+}
+
+.about__points {
+  margin-top: 35px;
+  display: grid;
+  gap: 20px;
+}
+
+.about__point {
+  border-left: 2px solid var(--gold);
+  padding-left: 18px;
+}
+
+.about__point h3 {
+  font-family: 'Oswald';
+  text-transform: uppercase;
+}
+
+.about__point p {
+  color: var(--gray);
+  font-size: 0.9rem;
+}
+
+/* ================= SECTIONS ================= */
+
+.programs,
+.membership,
+.trainers,
+.gallery,
+.testimonials,
+.contact {
+  padding: 110px 5%;
+}
+
+.section-heading {
+  max-width: 700px;
+  margin: 0 auto 60px;
+  text-align: center;
+}
+
+/* ================= PROGRAMS ================= */
+
+.programs {
+  background: var(--dark);
+}
+
+.programs__grid {
+  max-width: 1300px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.program-card {
+  position: relative;
+  height: 480px;
+  overflow: hidden;
+}
+
+.program-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.5s;
+}
+
+.program-card:hover img {
+  transform: scale(1.1);
+}
+
+.program-card__overlay {
+  position: absolute;
+  inset: 0;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  background: linear-gradient(transparent, rgba(0,0,0,0.95));
+}
+
+.program-card h3 {
+  font-family: 'Oswald';
+  font-size: 1.7rem;
+  text-transform: uppercase;
+}
+
+.program-card p {
+  color: #ccc;
+  font-size: 0.9rem;
+  margin: 10px 0;
+}
+
+.program-card__link {
+  color: var(--gold);
+  font-weight: bold;
+}
+
+/* ================= MEMBERSHIP ================= */
+
+.membership__grid {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.membership-card {
+  padding: 45px 35px;
+  background: var(--dark-2);
+  border: 1px solid var(--border);
+  transition: 0.3s;
+}
+
+.membership-card:hover {
+  transform: translateY(-10px);
+  border-color: var(--gold);
+}
+
+.membership-card--featured {
+  border: 2px solid var(--gold);
+  transform: scale(1.04);
+}
+
+.membership-card__badge {
+  color: var(--gold);
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 2px;
+}
+
+.membership-card h3 {
+  font-family: 'Oswald';
+  font-size: 2rem;
+  margin: 15px 0;
+}
+
+.membership-card__price {
+  font-size: 2.2rem;
+  font-weight: bold;
+  color: var(--gold);
+  margin-bottom: 25px;
+}
+
+.membership-card ul {
+  list-style: none;
+  margin-bottom: 30px;
+}
+
+.membership-card li {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+  color: #bbb;
+}
+
+/* ================= TRAINERS ================= */
+
+.trainers {
+  background: var(--dark);
+}
+
+.trainers__grid {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.trainer-card {
+  background: var(--black);
+}
+
+.trainer-card img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  filter: grayscale(30%);
+  transition: 0.4s;
+}
+
+.trainer-card:hover img {
+  filter: grayscale(0%);
+}
+
+.trainer-card__content {
+  padding: 25px;
+}
+
+.trainer-card h3 {
+  font-family: 'Oswald';
+  font-size: 1.6rem;
+}
+
+.trainer-card p {
+  color: var(--gold);
+}
+
+/* ================= GALLERY ================= */
+
+.gallery__grid {
+  max-width: 1300px;
+  margin: auto;
+  columns: 3 250px;
+  column-gap: 18px;
+}
+
+.gallery__item {
+  margin-bottom: 18px;
+  overflow: hidden;
+}
+
+.gallery__item img {
+  width: 100%;
+  transition: 0.4s;
+}
+
+.gallery__item:hover img {
+  transform: scale(1.06);
+}
+
+/* ================= TESTIMONIAL ================= */
+
+.testimonials {
+  background: var(--gold);
+  color: black;
+  text-align: center;
+}
+
+.testimonial {
+  display: none;
+  max-width: 800px;
+  margin: auto;
+}
+
+.testimonial.active {
+  display: block;
+}
+
+.testimonial__quote {
+  font-size: clamp(1.3rem, 3vw, 2rem);
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.testimonial__name {
+  margin-top: 25px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+/* ================= CTA ================= */
+
+.cta {
+  padding: 130px 5%;
+  text-align: center;
+  background:
+    linear-gradient(rgba(0,0,0,.7), rgba(0,0,0,.9)),
+    url('https://images.unsplash.com/photo-1538805060514-97d9cc17730c?auto=format&fit=crop&w=1920&q=80') center/cover;
+}
+
+.cta h2 {
+  font-family: 'Oswald';
+  font-size: clamp(3rem, 7vw, 6rem);
+  text-transform: uppercase;
+  max-width: 900px;
+  margin: auto;
+}
+
+/* ================= CONTACT ================= */
+
+.contact__grid {
+  max-width: 1100px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 70px;
+}
+
+.contact__item {
+  margin-bottom: 28px;
+}
+
+.contact__item h3 {
+  font-family: 'Oswald';
+  color: var(--gold);
+  text-transform: uppercase;
+}
+
+.contact__item p,
+.contact__item a {
+  color: var(--gray);
+}
+
+.contact__form {
+  display: grid;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  margin-bottom: 8px;
+  font-size: 0.85rem;
+}
+
+.form-group input,
+.form-group textarea {
+  background: var(--dark);
+  border: 1px solid var(--border);
+  padding: 15px;
+  color: white;
+  font-family: inherit;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--gold);
+}
+
+.form-error {
+  color: #ff6b6b;
+  font-size: 0.75rem;
+  margin-top: 5px;
+}
+
+.contact__success {
+  color: var(--gold);
+}
+
+/* ================= FOOTER ================= */
+
+.footer {
+  border-top: 1px solid var(--border);
+  padding: 45px 5%;
+}
+
+.footer__inner {
+  max-width: 1200px;
+  margin: auto;
+  text-align: center;
+}
+
+.footer__links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin: 25px 0;
+  color: var(--gray);
+}
+
+.footer__copy {
+  color: #666;
+  font-size: 0.8rem;
+}
+
+/* ================= BACK TO TOP ================= */
+
+.back-to-top {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  width: 45px;
+  height: 45px;
+  border: none;
+  background: var(--gold);
+  color: black;
+  font-size: 1.3rem;
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transition: 0.3s;
+}
+
+.back-to-top.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* ================= ANIMATIONS ================= */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(35px);
+  transition: all 0.8s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 900px) {
+
+  .navbar__nav {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: #111;
+    flex-direction: column;
+    padding: 25px;
+    display: none;
+  }
+
+  .navbar__nav.active {
+    display: flex;
+  }
+
+  .navbar__cta {
+    display: none;
+  }
+
+  .navbar__toggle {
+    display: block;
+  }
+
+  .about,
+  .contact__grid {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .programs__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .membership__grid,
+  .trainers__grid {
+    grid-template-columns: 1fr;
+    max-width: 500px;
+  }
+
+  .membership-card--featured {
+    transform: none;
+  }
+
+  .stats__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+
+  .hero__actions {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .programs__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stats__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .about__media img {
+    height: 400px;
+  }
+
+  .program-card {
+    height: 400px;
+  }
+
+  .programs,
+  .membership,
+  .trainers,
+  .gallery,
+  .testimonials,
+  .contact {
+    padding: 80px 5%;
+  }
+}

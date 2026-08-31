@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Iron Forge Fitness — Build The Body. Forge The Mind.</title>
+  <meta name="description" content="Iron Forge Fitness is a premium strength and conditioning gym. Train harder, become stronger, unlock your potential.">
+
+  <!-- Fonts: Oswald (condensed, industrial display) + Inter (clean body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar" id="navbar">
+    <div class="navbar__inner">
+      <a href="#hero" class="navbar__logo">IRON <span>FORGE</span></a>
+
+      <nav class="navbar__nav" id="primaryNav">
+        <a href="#about" class="navbar__link">About</a>
+        <a href="#programs" class="navbar__link">Programs</a>
+        <a href="#membership" class="navbar__link">Membership</a>
+        <a href="#trainers" class="navbar__link">Trainers</a>
+        <a href="#gallery" class="navbar__link">Gallery</a>
+        <a href="#contact" class="navbar__link">Contact</a>
+      </nav>
+
+      <a href="#membership" class="btn btn--gold btn--small navbar__cta">Join Now</a>
+
+      <button class="navbar__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="primaryNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ================= HERO ================= -->
+  <section class="hero" id="hero">
+    <div class="hero__bg">
+      <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1920&q=80" alt="Athlete gripping a barbell mid-lift under dramatic gym lighting" loading="eager">
+      <div class="hero__scrim"></div>
+    </div>
+
+    <div class="hero__content">
+      <p class="hero__kicker">Iron Forge Fitness &mdash; Est. 2021</p>
+      <h1 class="hero__title">
+        Build the body.<br>Forge the mind.
+      </h1>
+      <p class="hero__subtitle">Train harder. Become stronger. Unlock your potential.</p>
+
+      <div class="hero__actions">
+        <a href="#membership" class="btn btn--gold">Join The Movement</a>
+        <a href="#programs" class="btn btn--outline">View Programs</a>
+      </div>
+    </div>
+
+    <a href="#stats" class="hero__scroll" aria-label="Scroll to next section">
+      <span class="hero__scroll-line"></span>
+      <span class="hero__scroll-text">Scroll</span>
+    </a>
+  </section>
+
+  <!-- ================= STATS ================= -->
+  <section class="stats" id="stats">
+    <div class="stats__grid">
+      <div class="stat">
+        <span class="stat__number" data-target="500" data-suffix="+">0</span>
+        <span class="stat__label">Members Training</span>
+      </div>
+      <div class="stat">
+        <span class="stat__number" data-target="10" data-suffix="+">0</span>
+        <span class="stat__label">Elite Coaches</span>
+      </div>
+      <div class="stat">
+        <span class="stat__number" data-target="24" data-suffix="/7">0</span>
+        <span class="stat__label">Access</span>
+      </div>
+      <div class="stat">
+        <span class="stat__number" data-target="5" data-suffix="">0</span>
+        <span class="stat__label">Years Strong</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section class="about" id="about">
+    <div class="about__media reveal">
+      <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1200&q=80" alt="Interior of the Iron Forge Fitness weight room with rows of dumbbells">
+      <div class="about__media-frame"></div>
+    </div>
+
+    <div class="about__content reveal">
+      <p class="about__eyebrow">Who we are</p>
+      <h2 class="about__title">This is not just a gym.</h2>
+      <p class="about__text">
+        Iron Forge is a floor built for people who are done making excuses. No mirrors for posing,
+        no equipment gathering dust &mdash; every rack, plate and platform here exists to move you
+        closer to a version of yourself you haven't met yet.
+      </p>
+      <p class="about__text">
+        Our coaches program your training like engineers, not enthusiasts. Every session is measured,
+        adjusted and pushed &mdash; because comfort has never built anything worth having.
+      </p>
+
+      <div class="about__points">
+        <div class="about__point">
+          <h3>Real coaching</h3>
+          <p>Every member gets a programming review, not a generic plan pulled off a wall.</p>
+        </div>
+        <div class="about__point">
+          <h3>Built for intensity</h3>
+          <p>Competition-grade platforms, plates and rigs &mdash; equipment that keeps up with you.</p>
+        </div>
+        <div class="about__point">
+          <h3>Open around the clock</h3>
+          <p>Train at 5am or midnight. The floor doesn't close on your ambition.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROGRAMS ================= -->
+  <section class="programs" id="programs">
+    <div class="section-heading reveal">
+      <p class="section-heading__eyebrow">Training</p>
+      <h2 class="section-heading__title">Programs built to break plateaus.</h2>
+    </div>
+
+    <div class="programs__grid">
+      <article class="program-card reveal">
+        <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=900&q=80" alt="Athlete performing a heavy barbell squat" loading="lazy">
+        <div class="program-card__overlay">
+          <h3>Strength &amp; Muscle</h3>
+          <p>Progressive overload programming built around the big lifts &mdash; squat, bench, deadlift, press.</p>
+          <a href="#membership" class="program-card__link">Explore program &rsaquo;</a>
+        </div>
+      </article>
+
+      <article class="program-card reveal">
+        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=900&q=80" alt="Person performing a battle rope conditioning workout" loading="lazy">
+        <div class="program-card__overlay">
+          <h3>Fat Loss</h3>
+          <p>Metabolic conditioning and nutrition coaching designed for sustainable, visible results.</p>
+          <a href="#membership" class="program-card__link">Explore program &rsaquo;</a>
+        </div>
+      </article>
+
+      <article class="program-card reveal">
+        <img src="https://images.unsplash.com/photo-1601422407692-ec4eeec1d9b3?auto=format&fit=crop&w=900&q=80" alt="Group CrossFit-style training session with kettlebells" loading="lazy">
+        <div class="program-card__overlay">
+          <h3>CrossFit</h3>
+          <p>High-intensity functional workouts that change daily and never let your body adapt.</p>
+          <a href="#membership" class="program-card__link">Explore program &rsaquo;</a>
+        </div>
+      </article>
+
+      <article class="program-card reveal">
+        <img src="https://images.unsplash.com/photo-1571388208497-71bedc66e932?auto=format&fit=crop&w=900&q=80" alt="Personal trainer coaching a client through a lift" loading="lazy">
+        <div class="program-card__overlay">
+          <h3>Personal Coaching</h3>
+          <p>One-on-one programming, form correction and accountability from a dedicated coach.</p>
+          <a href="#membership" class="program-card__link">Explore program &rsaquo;</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ================= MEMBERSHIP ================= -->
+  <section class="membership" id="membership">
+    <div class="section-heading section-heading--light reveal">
+      <p class="section-heading__eyebrow">Membership</p>
+      <h2 class="section-heading__title">Pick your level of commitment.</h2>
+    </div>
+
+    <div class="membership__grid">
+      <div class="plan-card reveal">
+        <h3 class="plan-card__name">Starter</h3>
+        <p class="plan-card__price">&#8377;999<span>/month</span></p>
+        <p class="plan-card__desc">For anyone getting serious about consistent training.</p>
+        <ul class="plan-card__features">
+          <li>Full gym floor access</li>
+          <li>Standard operating hours</li>
+          <li>Locker room &amp; showers</li>
+          <li>Free fitness assessment</li>
+        </ul>
+        <button class="btn btn--outline plan-card__btn" data-plan="Starter">Join Now</button>
+      </div>
+
+      <div class="plan-card plan-card--featured reveal">
+        <span class="plan-card__badge">Most Popular</span>
+        <h3 class="plan-card__name">Forge</h3>
+        <p class="plan-card__price">&#8377;1,499<span>/month</span></p>
+        <p class="plan-card__desc">Our most-chosen plan &mdash; built for real progress.</p>
+        <ul class="plan-card__features">
+          <li>Everything in Starter</li>
+          <li>24/7 gym access</li>
+          <li>2 group classes weekly</li>
+          <li>Monthly progress check-in</li>
+          <li>Nutrition guidance</li>
+        </ul>
+        <button class="btn btn--gold plan-card__btn" data-plan="Forge">Join Now</button>
+      </div>
+
+      <div class="plan-card reveal">
+        <h3 class="plan-card__name">Elite</h3>
+        <p class="plan-card__price">&#8377;2,499<span>/month</span></p>
+        <p class="plan-card__desc">Full access, full coaching, zero limits.</p>
+        <ul class="plan-card__features">
+          <li>Everything in Forge</li>
+          <li>Weekly 1-on-1 coaching</li>
+          <li>Custom training program</li>
+          <li>Priority class booking</li>
+          <li>Recovery zone access</li>
+        </ul>
+        <button class="btn btn--outline plan-card__btn" data-plan="Elite">Join Now</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TRAINERS ================= -->
+  <section class="trainers" id="trainers">
+    <div class="section-heading reveal">
+      <p class="section-heading__eyebrow">Coaches</p>
+      <h2 class="section-heading__title">Trained by people who've done the work.</h2>
+    </div>
+
+    <div class="trainers__grid">
+      <article class="trainer-card reveal">
+        <div class="trainer-card__img">
+          <img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?auto=format&fit=crop&w=700&q=80" alt="Portrait of Alex Morgan, strength coach" loading="lazy">
+        </div>
+        <h3 class="trainer-card__name">Alex Morgan</h3>
+        <p class="trainer-card__role">Strength Coach</p>
+        <p class="trainer-card__bio">Former competitive powerlifter specializing in raw strength and technique.</p>
+      </article>
+
+      <article class="trainer-card reveal">
+        <div class="trainer-card__img">
+          <img src="https://images.unsplash.com/photo-1518310383802-640c2de311b2?auto=format&fit=crop&w=700&q=80" alt="Portrait of Sarah Johnson, fitness coach" loading="lazy">
+        </div>
+        <h3 class="trainer-card__name">Sarah Johnson</h3>
+        <p class="trainer-card__role">Fitness Coach</p>
+        <p class="trainer-card__bio">Specialist in fat loss programming and sustainable habit coaching.</p>
+      </article>
+
+      <article class="trainer-card reveal">
+        <div class="trainer-card__img">
+          <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=700&q=80" alt="Portrait of Ryan Cooper, CrossFit trainer" loading="lazy">
+        </div>
+        <h3 class="trainer-card__name">Ryan Cooper</h3>
+        <p class="trainer-card__role">CrossFit Trainer</p>
+        <p class="trainer-card__bio">Certified CrossFit L2 coach running our daily functional fitness classes.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ================= GALLERY ================= -->
+  <section class="gallery" id="gallery">
+    <div class="section-heading reveal">
+      <p class="section-heading__eyebrow">Results</p>
+      <h2 class="section-heading__title">Proof on the floor.</h2>
+    </div>
+
+    <div class="gallery__grid">
+      <div class="gallery__item gallery__item--tall reveal">
+        <img src="https://images.unsplash.com/photo-1571731956672-f2b94d7dd0cb?auto=format&fit=crop&w=800&q=80" alt="Athlete resting between heavy sets" loading="lazy">
+      </div>
+      <div class="gallery__item reveal">
+        <img src="https://images.unsplash.com/photo-1584466977773-e625c37cdd50?auto=format&fit=crop&w=800&q=80" alt="Close-up of hands chalking up before a lift" loading="lazy">
+      </div>
+      <div class="gallery__item reveal">
+        <img src="https://images.unsplash.com/photo-1546483875-ad9014c88eba?auto=format&fit=crop&w=800&q=80" alt="Group training session on the gym floor" loading="lazy">
+      </div>
+      <div class="gallery__item gallery__item--wide reveal">
+        <img src="https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?auto=format&fit=crop&w=1000&q=80" alt="Rows of weight plates and barbells" loading="lazy">
+      </div>
+      <div class="gallery__item reveal">
+        <img src="https://images.unsplash.com/photo-1550345332-09e3ac987658?auto=format&fit=crop&w=800&q=80" alt="Athlete mid rep on a pull-up bar" loading="lazy">
+      </div>
+      <div class="gallery__item gallery__item--tall reveal">
+        <img src="https://images.unsplash.com/photo-1521804906057-1df8fdb718b7?auto=format&fit=crop&w=800&q=80" alt="Trainer spotting a client during a bench press" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TESTIMONIALS ================= -->
+  <section class="testimonials" id="testimonials">
+    <div class="section-heading section-heading--light reveal">
+      <p class="section-heading__eyebrow">Member stories</p>
+      <h2 class="section-heading__title">What the floor has done for them.</h2>
+    </div>
+
+    <div class="testimonial-slider reveal" id="testimonialSlider">
+      <div class="testimonial-slider__track" id="testimonialTrack">
+        <blockquote class="testimonial">
+          <p class="testimonial__quote">I walked in barely able to finish a warm-up set. Fourteen months later I'm stronger than most people I know. The coaching here doesn't let you coast.</p>
+          <footer class="testimonial__author">
+            <span class="testimonial__name">Priya Nair</span>
+            <span class="testimonial__role">Member since 2023</span>
+          </footer>
+        </blockquote>
+
+        <blockquote class="testimonial">
+          <p class="testimonial__quote">Every other gym I tried felt the same after a month. Iron Forge changes the stimulus constantly &mdash; I've never plateaued here.</p>
+          <footer class="testimonial__author">
+            <span class="testimonial__name">Rohit Sharma</span>
+            <span class="testimonial__role">Member since 2022</span>
+          </footer>
+        </blockquote>
+
+        <blockquote class="testimonial">
+          <p class="testimonial__quote">The 24/7 access changed everything for my schedule, but it's the coaches who kept me showing up. Best decision I've made for my health.</p>
+          <footer class="testimonial__author">
+            <span class="testimonial__name">Ananya Deshmukh</span>
+            <span class="testimonial__role">Member since 2024</span>
+          </footer>
+        </blockquote>
+      </div>
+
+      <div class="testimonial-slider__controls">
+        <button class="testimonial-slider__btn" id="testimonialPrev" aria-label="Previous testimonial">&#8249;</button>
+        <div class="testimonial-slider__dots" id="testimonialDots"></div>
+        <button class="testimonial-slider__btn" id="testimonialNext" aria-label="Next testimonial">&#8250;</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FINAL CTA ================= -->
+  <section class="final-cta">
+    <div class="final-cta__bg">
+      <img src="https://images.unsplash.com/photo-1546817160-1a1f2c5c7fea?auto=format&fit=crop&w=1920&q=80" alt="Silhouette of an athlete lifting weights at dusk" loading="lazy">
+      <div class="final-cta__scrim"></div>
+    </div>
+    <div class="final-cta__content reveal">
+      <h2>Your strongest version is waiting.</h2>
+      <a href="#membership" class="btn btn--gold btn--large">Start Today</a>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section class="contact" id="contact">
+    <div class="section-heading reveal">
+      <p class="section-heading__eyebrow">Get in touch</p>
+      <h2 class="section-heading__title">Come see the floor for yourself.</h2>
+    </div>
+
+    <div class="contact__grid">
+      <div class="contact__info reveal">
+        <div class="contact__item">
+          <h3>Address</h3>
+          <p>221 Forge Street, Koregaon Park, Pune, Maharashtra 411001</p>
+        </div>
+        <div class="contact__item">
+          <h3>Phone</h3>
+          <p><a href="tel:+911234567890">+91 12345 67890</a></p>
+        </div>
+        <div class="contact__item">
+          <h3>Email</h3>
+          <p><a href="mailto:hello@ironforgefitness.com">hello@ironforgefitness.com</a></p>
+        </div>
+        <div class="contact__item">
+          <h3>Hours</h3>
+          <p>Open 24 hours, 7 days a week</p>
+        </div>
+      </div>
+
+      <form class="contact__form reveal" id="contactForm" novalidate>
+        <div class="form-group">
+          <label for="name">Full name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required>
+          <span class="form-error" id="nameError"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+          <span class="form-error" id="emailError"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone</label>
+          <input type="tel" id="phone" name="phone" placeholder="Your phone number">
+          <span class="form-error" id="phoneError"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Tell us about your goals" required></textarea>
+          <span class="form-error" id="messageError"></span>
+        </div>
+
+        <button type="submit" class="btn btn--gold contact__submit">Send Message</button>
+        <p class="contact__success" id="formSuccess" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <a href="#hero" class="navbar__logo">IRON <span>FORGE</span></a>
+      <nav class="footer__links">
+        <a href="#about">About</a>
+        <a href="#programs">Programs</a>
+        <a href="#membership">Membership</a>
+        <a href="#trainers">Trainers</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <p class="footer__copy">&copy; 2026 Iron Forge Fitness. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">&#8593;</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
